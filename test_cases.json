@@ -1,0 +1,54 @@
+[
+  {
+    "id": "TC-01",
+    "description": "Severe flood in residential area",
+    "input": {
+      "disaster_type": "Flood",
+      "location": "Baton Rouge, Louisiana",
+      "building_type": "Residential (Single-family)",
+      "damage_level": "Major",
+      "affected_area": "70%",
+      "structural_damage": "Foundation cracking, wall buckling on ground floor, roof intact",
+      "surrounding_damage": "Three adjacent properties with standing water; road access blocked"
+    }
+  },
+  {
+    "id": "TC-02",
+    "description": "Moderate earthquake damage to commercial building",
+    "input": {
+      "disaster_type": "Earthquake",
+      "location": "Los Angeles, California",
+      "building_type": "Commercial",
+      "damage_level": "Moderate",
+      "affected_area": "40%",
+      "structural_damage": "Partial column cracking, broken windows, non-structural partition walls collapsed",
+      "surrounding_damage": "Sidewalk uplift, gas leak reported two blocks away, neighboring office intact"
+    }
+  },
+  {
+    "id": "TC-03",
+    "description": "Catastrophic wildfire destruction of industrial facility",
+    "input": {
+      "disaster_type": "Wildfire",
+      "location": "Paradise, California",
+      "building_type": "Industrial",
+      "damage_level": "Catastrophic",
+      "affected_area": "95%",
+      "structural_damage": "Complete roof collapse, exterior walls standing but compromised, interior fully destroyed by fire",
+      "surrounding_damage": "Entire surrounding industrial block destroyed; hazmat materials on site; access restricted by fire department"
+    }
+  },
+  {
+    "id": "TC-04",
+    "description": "Minor hurricane damage to multi-family residential",
+    "input": {
+      "disaster_type": "Hurricane",
+      "location": "Tampa, Florida",
+      "building_type": "Residential (Multi-family)",
+      "damage_level": "Minor",
+      "affected_area": "15%",
+      "structural_damage": "Roof shingle loss, one broken window on 3rd floor, minor water intrusion in lobby",
+      "surrounding_damage": "Street flooding receded, neighboring buildings undamaged, utilities operational"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+# Core dependencies for the Disaster Damage Report Generator
+# All inference runs locally via Ollama — no GPU required
+
+# Web interface
+streamlit>=1.32.0
+
+# HTTP client for Ollama API calls
+requests>=2.31.0
+
+# (Standard library only beyond this point — no extra ML deps needed)
+# pathlib, json, re, datetime, argparse are all built-in to Python 3.10+
