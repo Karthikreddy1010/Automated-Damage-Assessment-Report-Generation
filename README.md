@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Disaster Damage Report Generator 🏚️
 
 A locally deployed AI system that generates structured, insurance-style disaster damage reports
