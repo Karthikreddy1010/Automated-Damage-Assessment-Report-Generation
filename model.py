@@ -92,7 +92,7 @@ def generate_report(
     user_prompt: str,
     model: str = DEFAULT_MODEL,
     temperature: float = 0.3,
-    max_tokens: int = 600,
+    max_tokens: int = 300,
 ) -> str:
     """
     Send a chat completion request to the local Ollama server.
@@ -129,7 +129,7 @@ def generate_report(
         response = requests.post(
             f"{OLLAMA_BASE_URL}/api/chat",
             json=payload,
-            timeout=180,  # Allow up to 2 min for slower CPUs
+            timeout=600,  # Allow up to 2 min for slower CPUs
         )
         response.raise_for_status()
         data = response.json()

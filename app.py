@@ -40,7 +40,7 @@ DISASTER_BG = {
 # ── Available segmentation models ─────────────────────────────────────────
 SEG_MODELS = {
     "Auto (OpenCV heuristics)":                        None,
-    "DeepLabV3+ Improved  (seg_best_improved.pth)":    "seg_best_improved.pth",
+    "Efficient Net +U Net  (seg_best_improved.pth)":    "seg_best_improved.pth",
     #"DeepLabV3+ Best  (seg_best.pth)":                 "seg_best.pth",
 }
 
