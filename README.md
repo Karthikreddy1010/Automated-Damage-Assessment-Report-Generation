@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Disaster Damage Report Generator 🏚️
 
 A locally deployed AI system that generates structured, insurance-style disaster damage reports
@@ -66,12 +66,7 @@ Prompt Engineering Layer
 Local LLM (Qwen via Ollama)
         ↓
 Structured 6-Section Report
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
-```
 
----
-
-<<<<<<< HEAD
 ## 1. Prerequisites
 
 - Python 3.10 or higher
@@ -111,12 +106,6 @@ Ollama is the local inference runtime. Install it from [https://ollama.com/downl
 
 ### 1. Install Ollama
 
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
-```bash
-curl -fsSL https://ollama.com/install.sh | sh
-```
-
-<<<<<<< HEAD
 **Windows:** Download the installer from the Ollama website.
 
 Verify installation:
@@ -153,12 +142,6 @@ ollama pull qwen2.5:3b
 
 ### 3. Start Server
 
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
-```bash
-ollama serve
-```
-
-<<<<<<< HEAD
 You should see: `Listening on 127.0.0.1:11434`
 
 ---
@@ -166,7 +149,6 @@ You should see: `Listening on 127.0.0.1:11434`
 ## 5. Install Python Dependencies
 =======
 ### 4. Install Dependencies
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
 
 ```bash
 pip install -r requirements.txt
@@ -174,7 +156,6 @@ pip install -r requirements.txt
 
 ---
 
-<<<<<<< HEAD
 ## 6. Run the Application
 
 ### Option A — Streamlit Web App (recommended for demo)
@@ -182,14 +163,15 @@ pip install -r requirements.txt
 ## ▶️ Usage
 
 ### 🔹 Web App (Recommended)
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
+
 
 ```bash
 streamlit run app.py
 ```
 
 <<<<<<< HEAD
-Open your browser at `http://localhost:8501`. Fill in the damage fields and click **Generate Report**.
+Open your browser at `http://localhost:8501`. Fill in the damage fields and click
+**Generate Report**.
 
 ### Option B — Command Line
 
@@ -224,12 +206,7 @@ python main.py --list-models
 ```bash
 python main.py
 python main.py --input case.json --save
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
-```
 
----
-
-<<<<<<< HEAD
 ## 7. Run Evaluation
 =======
 ## 🖼️ Image-Based Pipeline
@@ -247,13 +224,12 @@ python image_pipeline.py --image damage.jpg --save
 ---
 
 ## 🧪 Evaluation
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
+
 
 ```bash
 python evaluate.py
 ```
 
-<<<<<<< HEAD
 Runs all 4 test cases in `test_cases.json` and prints a summary table with latency, extracted
 severity, re-occupancy status, and section completeness. Results are also saved to `eval_results.json`.
 
@@ -387,4 +363,3 @@ Every report strictly follows:
 
 ---
 
->>>>>>> b3ccf206711cfc403f1f92582531b9d294f8b93e
